@@ -1,25 +1,25 @@
-# Harry — Roblox game portfolio
+# Harry’s portfolio
 
-A static, video-led portfolio built from the project media and local source material in `C:\Users\Administrator\Documents\Vyrova`. The six featured games are Boho Salon, Catalog Runway, The Lab, Farm Soy, Style Up, and Slime Game. Individual pet systems appear below the games.
+Harry’s Roblox portfolio opens with My Fidget Shop, then covers more Roblox experiences, gameplay systems, 3D and UI work, and three website concepts.
 
-## Preview
+## Local preview
 
-Run `node serve.mjs` in this folder, then open `http://127.0.0.1:4173`.
+```powershell
+node serve.mjs
+node verify.mjs
+```
 
-Run `node verify.mjs` to check local media references and the main content structure.
+Open [the local portfolio](http://127.0.0.1:4173/Portfolio/). The preview binds to loopback and accepts a custom `PORT`. The verification command checks the page order, media markup, and relative asset paths.
 
-The site has no package dependencies or build step. `serve.mjs` supports byte-range requests so the MP4 clips seek properly in the local preview.
+## GitHub Pages
 
-## Media and evidence
+GitHub Pages serves the root of `main` with `.nojekyll`. The canonical homepage is `index.html` at `/Portfolio/`. The previous `/Portfolio/take-two/` preview URL forwards to the homepage. The bundled demos live under `/Portfolio/demos/`.
 
-- The project videos are the final local highlight edits in `Vyrova\Media\Videos\Highlights`; the four pet-system clips come from its `Drafts\Pet Systems` folder. The reel is the V3 gameplay-audio export.
-- The stills and posters are supplied assets from `Vyrova\Media\Games` and the highlight preview folders. Files in `media/` retain the original bytes with slugged names.
-- The technical descriptions were checked against the Boho Salon, Catalog Runway, Style Up, SystemsLab, and SlimeGame project source and documentation. Farm Soy descriptions are limited to what the supplied footage shows.
-- The 3D modelling section curates six models and props from the original GitHub portfolio.
-- The contact email was supplied directly by Harry.
+The opening footage loads when scrolling starts. Other clips load when a viewer opens them, and closing the modal unloads its clip. Media links open the file directly when JavaScript is unavailable. Reduced-motion settings use a still opening and the same playable case study.
 
-Videos load only when a visitor plays them, or hovers a project image on a desktop pointer without reduced-motion or data-saving preferences. Only one clip plays at a time.
+## Project media
 
-## Deployment
-
-GitHub Pages serves this repository from the `main` branch root at `https://qwacky899.github.io/Portfolio/`. All site assets use relative paths so the site works under the `/Portfolio/` project path. The original portfolio images remain in the repository; selected models appear in the dedicated 3D modelling section. The portrait is the image supplied by Harry.
+- My Fidget Shop includes its Studio playtest and earlier slime-crafting footage in one case study. Two shorter edits from The Lab isolate driving and construction, and Farm Soy has separate farming and combat clips.
+- Makeup Mayhem uses the local Studio playtest. Return Denied has project notes in the source archive. A portfolio-ready recording was unavailable, so it is omitted from the playable selection.
+- Tart Riot, Late Cut, and Tin Tide use their original static sites, captured stills, and existing films. The bundled Tin Tide demo replaces the original access-restricted site link.
+- The complete project assets remain in the source projects. The portfolio includes the media and static builds needed for the public page.

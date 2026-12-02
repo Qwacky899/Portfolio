@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8ecd2">
+  <meta name="description" content="Tin Tide. Bright, smoky and hot tinned seafood for lunches worth stopping for.">
+  <title>Tin Tide | Pop the tin. Pass the bread.</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tin Tide | Pop the tin. Pass the bread.">
+  <meta property="og:description" content="Meet three tinned seafood favourites, find your next quick lunch and build a three-pack.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="tins.js"></script>
+  <script defer src="hero.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="Tin Tide home">TIN<span>✦</span>TIDE</a>
+    <nav aria-label="Main navigation"><a href="#tins">The tins</a><a href="#sourcing">Sourcing</a><a href="#lunch">Quick lunches</a></nav>
+    <a class="header-pack" href="#pack">Build a three-pack <b aria-hidden="true">↗</b></a>
+  </header>
+  <main id="main">
+    <section class="hero-track" id="top" aria-labelledby="hero-title">
+      <div class="hero">
+        <canvas id="opening" role="img" aria-label="A Lemon Sardines tin opens to reveal a lunch spread with sourdough and lemon."></canvas>
+        <div class="hero-wash"></div>
+        <div class="hero-content wrap">
+          <div class="hero-copy">
+            <p class="kicker">TINNED SEAFOOD FOR THE LUNCH TABLE</p>
+            <h1 id="hero-title">Pop the tin.<br>Pass the bread.</h1>
+            <div class="hero-actions">
+              <a class="button tomato" href="#tins">Explore the tins <span aria-hidden="true">↓</span></a>
+              <a class="button light" href="#pack">Build a three-pack <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-caption wrap"><span>LEMON SARDINES IN OLIVE OIL</span><span class="scroll-cue">SCROLL TO OPEN <b aria-hidden="true">↓</b></span></div>
+      </div>
+    </section>
+
+    <section class="lineup wrap" id="tins" aria-labelledby="tins-title">
+      <div class="section-head">
+        <div><p class="kicker">THE TINS</p><h2 id="tins-title">Meet the catch.</h2></div>
+        <p>Bright, smoky or hot. Three very good reasons to keep bread in the house.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="product-photo lemon"><img data-tin="lemon" alt="Tin Tide Lemon Sardines in a cream and yellow tin with cobalt lettering."></div>
+          <div class="product-copy">
+            <p class="kicker">BRIGHT &amp; BRINY</p><h3>Lemon Sardines</h3>
+            <p>Silky sardines, olive oil and a bright snap of lemon.</p>
+            <p class="serve"><strong>Try them on</strong> warm sourdough with lemon and flaky salt.</p>
+            <button class="text-button" data-add="lemon">Add to three-pack <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+        <article class="product">
+          <div class="product-photo smoke"><img data-tin="smoke" alt="Tin Tide Smoked Mussels in a tomato-red tin with cream lettering."></div>
+          <div class="product-copy">
+            <p class="kicker">SMOKY &amp; SAVOURY</p><h3>Smoked Mussels</h3>
+            <p>Plump mussels with a gentle smoke and a sweet, briny finish.</p>
+            <p class="serve"><strong>Try them with</strong> butter beans, parsley and a splash of sherry vinegar.</p>
+            <button class="text-button" data-add="smoke">Add to three-pack <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+        <article class="product">
+          <div class="product-photo chilli"><img data-tin="chilli" alt="Tin Tide Chilli Mackerel in a pale blue tin with cobalt lettering and a red border."></div>
+          <div class="product-copy">
+            <p class="kicker">RICH &amp; WARM</p><h3>Chilli Mackerel</h3>
+            <p>Meaty mackerel in chilli oil with a slow, warming heat.</p>
+            <p class="serve"><strong>Try it over</strong> hot rice with cucumber, lime and spring onion.</p>
+            <button class="text-button" data-add="chilli">Add to three-pack <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sourcing blue" id="sourcing" aria-labelledby="sourcing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="kicker">THE CATCH RECORD</p><h2 id="sourcing-title">From the water.</h2></div>
+          <p>Every tin has a place of origin and a species worth knowing by name.</p>
+        </div>
+        <div class="catch-record">
+          <article>
+            <img data-species="lemon" alt="">
+            <div><h3>European sardine</h3><p class="latin">Sardina pilchardus</p></div>
+            <p class="origin"><span>ATLANTIC COAST</span>Matosinhos, Portugal</p>
+          </article>
+          <article>
+            <img data-species="smoke" alt="">
+            <div><h3>Mediterranean mussel</h3><p class="latin">Mytilus galloprovincialis</p></div>
+            <p class="origin"><span>RÍA DE AROUSA</span>Galicia, Spain</p>
+          </article>
+          <article>
+            <img data-species="chilli" alt="">
+            <div><h3>Atlantic mackerel</h3><p class="latin">Scomber scombrus</p></div>
+            <p class="origin"><span>CORNISH WATERS</span>Cornwall, England</p>
+          </article>
+        </div>
+        <p class="origin-note">Species and origins are part of the fictional Tin Tide range.</p>
+      </div>
+    </section>
+
+    <section class="lunch wrap" id="lunch" aria-labelledby="lunch-title">
+      <div class="section-head">
+        <div><p class="kicker">QUICK LUNCHES</p><h2 id="lunch-title">Put a tin to work.</h2></div>
+        <p>Two lunches for when you’ve got ten minutes and something good in the cupboard.</p>
+      </div>
+      <div class="lunch-grid">
+        <article class="recipe">
+          <img src="assets/sardines-on-toast.webp" width="768" height="820" alt="Cobalt and tomato ink illustration of sardines on toast with a lemon wedge.">
+          <div>
+            <p class="kicker">5 MIN · SERVES 1</p>
+            <h3>Lemony sardine toast</h3>
+            <p>Toast a thick slice of sourdough and rub it with a cut garlic clove. Lay the sardines on top, spoon over a little tin oil and finish with a squeeze of lemon and flaky salt.</p>
+          </div>
+        </article>
+        <article class="recipe">
+          <img src="assets/mussels-and-beans.webp" width="768" height="820" alt="Two-ink illustration of a bowl of butter beans and mussels with a fork.">
+          <div>
+            <p class="kicker">10 MIN · SERVES 2</p>
+            <h3>Smoky mussels &amp; beans</h3>
+            <p>Warm a drained can of butter beans with a splash of water. Fold through the mussels and a spoonful of their oil. Finish with chopped parsley and sherry vinegar, then pass the bread.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="builder" id="pack" aria-labelledby="pack-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="kicker">THE MIX-AND-MATCH PACK</p><h2 id="pack-title">Three tins. Your pick.</h2></div>
+          <p>Pick three favourites in any combination. Get one of each, or make it three of the one you love.</p>
+        </div>
+        <div class="builder-layout">
+          <div class="pack-options" aria-label="Choose tins">
+            <button class="option" data-select="lemon"><img data-tin="lemon" alt=""><span>Lemon Sardines<small>Lemon &amp; olive oil</small></span><b aria-hidden="true">+</b></button>
+            <button class="option" data-select="smoke"><img data-tin="smoke" alt=""><span>Smoked Mussels<small>Gentle smoke</small></span><b aria-hidden="true">+</b></button>
+            <button class="option" data-select="chilli"><img data-tin="chilli" alt=""><span>Chilli Mackerel<small>Slow chilli heat</small></span><b aria-hidden="true">+</b></button>
+          </div>
+          <div class="pack-panel">
+            <div class="pack-status"><h3>Your three-pack</h3><p id="pack-count" aria-live="polite">3 slots left</p></div>
+            <ol class="slots" id="slots" aria-label="Tins in your pack"></ol>
+            <button class="button tomato pack-action" id="confirm-pack" disabled>Save my three-pack <span aria-hidden="true">↗</span></button>
+            <p id="pack-feedback" class="pack-feedback" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="questions wrap" id="questions" aria-labelledby="questions-title">
+      <div><p class="kicker">PRODUCT QUESTIONS</p><h2 id="questions-title">Good to know.</h2></div>
+      <div class="accordion">
+        <details><summary>Can I eat the seafood straight from the tin?</summary><p>Yes. All three are ready to eat. Open, fork onto toast, or tip the whole tin into a bowl to share.</p></details>
+        <details><summary>What’s in each tin?</summary><p>Lemon Sardines are packed in olive oil with lemon. Smoked Mussels are gently smoked and packed in oil. Chilli Mackerel is packed in chilli oil. The range contains fish and molluscs.</p></details>
+        <details><summary>Can I choose three of the same tin?</summary><p>Yes. Add any combination of three tins. Tap a filled slot to take that tin out and swap it for another.</p></details>
+        <details><summary>How spicy is the Chilli Mackerel?</summary><p>It has a steady, warming heat. For a gentler bite, serve it with rice and use less of the chilli oil.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer blue">
+    <div class="wrap">
+      <div class="footer-top"><h2>What’s for lunch?</h2><a class="button tomato" href="#pack">Build a three-pack <span aria-hidden="true">↗</span></a></div>
+      <div class="footer-mark" aria-hidden="true">TIN<span>✦</span>TIDE</div>
+      <div class="footer-bottom"><p>Tin Tide is a fictional seafood brand.</p><a href="#">Back to top ↑</a></div>
+    </div>
+  </footer>
+  <div id="walk-cursor" aria-hidden="true"></div>
+</body>
+</html>

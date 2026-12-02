@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161410">
+  <meta name="description" content="Explore Late Cut, a fictional three-night independent film festival in Bellwick. Browse the six-film programme, compare passes and plan your screenings.">
+  <title>Late Cut — Independent Film Festival</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projector.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead" id="top">
+    <div class="wrap nav">
+      <a class="lockup" href="#top" aria-label="Late Cut home"><i></i>LATE<span>CUT</span></a>
+      <nav aria-label="Festival">
+        <a href="#programme">Programme</a>
+        <a href="#venues">Venues</a>
+        <a href="#passes">Passes <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-well wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="record"></span> Independent film festival</p>
+          <h1 id="hero-title">Stay for the<br><em>late show.</em></h1>
+          <p class="hero-info">15–17 Oct 2027 <span></span> Bellwick</p>
+          <div class="hero-actions">
+            <a class="button orange" href="#programme">View programme <b aria-hidden="true">↘</b></a>
+            <a class="button outline" href="#passes">Compare passes <b aria-hidden="true">↗</b></a>
+          </div>
+        </div>
+        <div class="projector-well" aria-hidden="true">
+          <canvas id="projector" width="980" height="850"></canvas>
+          <div class="projector-tech"><span>35 MM</span><span>24 FPS</span></div>
+        </div>
+        <a class="scroll-note eyebrow" href="#opening"><span aria-hidden="true">↓</span> Scroll to thread the film</a>
+      </div>
+    </section>
+    <section class="opening paper" id="opening" aria-labelledby="opening-title">
+      <div class="wrap">
+        <div class="rule-label"><span><i class="record"></i> Opening night</span><span>Fri 15 Oct</span></div>
+        <div class="opening-grid">
+          <figure class="opening-poster">
+            <div class="poster blue-hour" id="poster-target" role="img" aria-label="Blue Hour Motel poster. A rain-slick roadside motel under a blue night sky, with a red neon sign.">
+              <span class="poster-series" aria-hidden="true">Late Cut presents</span>
+              <span class="poster-title" aria-hidden="true">BLUE HOUR<br>MOTEL</span>
+              <span class="poster-credit" aria-hidden="true">A film by Mara Vale</span>
+            </div>
+            <figcaption><span>Blue Hour Motel</span><span>Dir. Mara Vale · 2027</span></figcaption>
+          </figure>
+          <div class="opening-copy">
+            <p class="eyebrow highlight">Opening film</p>
+            <h2 id="opening-title">Blue Hour<br> Motel</h2>
+            <p class="synopsis">A night clerk finds a room key that belongs to a guest who checked out twenty years ago. As a storm closes the highway, she follows the key through the motel’s empty rooms and into a disappearance the town still refuses to talk about.</p>
+            <dl class="screen-facts">
+              <div><dt>Screening</dt><dd>Fri 15 Oct · 19:30</dd></div>
+              <div><dt>Venue</dt><dd>The Splice</dd></div>
+              <div><dt>Runtime</dt><dd>96 min · + Q&amp;A</dd></div>
+            </dl>
+            <button class="button ink" type="button" data-film="blue-hour">Screening details <b aria-hidden="true">↗</b></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="programme paper" id="programme" aria-labelledby="programme-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow highlight">15–17 October</p><h2 id="programme-title">The programme</h2></div>
+          <p>Six independent films across three nights. Find your screening by day or venue.</p>
+        </div>
+        <div class="filters">
+          <div class="days" role="group" aria-label="Filter by day">
+            <button type="button" data-day="all" aria-pressed="true">All nights</button>
+            <button type="button" data-day="fri" aria-pressed="false">Fri 15</button>
+            <button type="button" data-day="sat" aria-pressed="false">Sat 16</button>
+            <button type="button" data-day="sun" aria-pressed="false">Sun 17</button>
+          </div>
+          <label class="venue-select"><span>Venue</span><select id="venue-filter"><option value="all">All venues</option><option value="splice">The Splice</option><option value="signal">Signal House</option><option value="lantern">The Lantern Room</option></select></label>
+        </div>
+        <div class="programme-status">
+          <p class="result-count eyebrow" aria-live="polite"></p>
+          <button class="plan-link" type="button" data-plan>My screenings <span class="plan-count">0</span></button>
+        </div>
+        <div id="programme-grid" class="film-grid"></div>
+        <div id="empty" hidden><p>No screenings match these filters.</p><button type="button" class="button ink" id="reset">Clear filters <b aria-hidden="true">↗</b></button></div>
+      </div>
+    </section>
+    <section class="venues" id="venues" aria-labelledby="venues-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow highlight">Getting there</p><h2 id="venues-title">The venues</h2></div>
+          <p>Three screens across Bellwick, all within a 15-minute walk of Central Station.</p>
+        </div>
+        <div class="venue-grid">
+          <article id="splice">
+            <div class="venue-image splice" aria-hidden="true"><span>The<br>Splice</span></div>
+            <h3>The Splice</h3><p class="address">8 Cutter Street</p>
+            <dl><div><dt>Transport</dt><dd>5 min from Central Station, west exit.</dd></div><div><dt>Access</dt><dd>Step-free front entrance, wheelchair spaces, accessible toilet and hearing loop.</dd></div></dl>
+          </article>
+          <article id="signal">
+            <div class="venue-image signal" aria-hidden="true"><span>Signal<br>House</span></div>
+            <h3>Signal House</h3><p class="address">14 Wire Lane</p>
+            <dl><div><dt>Transport</dt><dd>10 min from Central Station or bus 4 to Wire Lane.</dd></div><div><dt>Access</dt><dd>Ramp at the side entrance, wheelchair spaces and accessible toilet.</dd></div></dl>
+          </article>
+          <article id="lantern">
+            <div class="venue-image lantern" aria-hidden="true"><span>The Lantern<br>Room</span></div>
+            <h3>The Lantern Room</h3><p class="address">3 Foundry Yard</p>
+            <dl><div><dt>Transport</dt><dd>15 min from Central Station or bus 8 to Foundry Yard.</dd></div><div><dt>Access</dt><dd>Lift to the first-floor screen, wheelchair spaces and accessible toilet.</dd></div></dl>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="passes" id="passes" aria-labelledby="passes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Tickets &amp; passes</p><h2 id="passes-title">Choose your pass</h2></div>
+          <p>Come for one screening or make a weekend of it. Prices are per person.</p>
+        </div>
+        <div class="ticket-grid">
+          <article class="ticket single">
+            <div class="ticket-main"><p class="eyebrow">One screening</p><h3>Single ticket</h3><p>One seat at a screening you choose, including any listed Q&amp;A.</p><a href="#programme">Find a screening <span aria-hidden="true">↗</span></a></div>
+            <div class="ticket-stub"><strong>£12</strong><span>Per screening</span><i aria-hidden="true"></i></div>
+          </article>
+          <article class="ticket full">
+            <div class="ticket-main"><p class="eyebrow">All three nights</p><h3>Festival pass</h3><p>Reserve a seat at each of the six screenings, including opening night.</p><a href="#arrival">Pass and arrival info <span aria-hidden="true">↗</span></a><button class="plan-link" type="button" data-plan>Plan your screenings <span aria-hidden="true">↗</span></button></div>
+            <div class="ticket-stub"><strong>£48</strong><span>Per festival</span><i aria-hidden="true"></i></div>
+          </article>
+        </div>
+        <p class="pass-note">Every screening requires a seat reservation. Pass holders choose their screenings individually.</p>
+      </div>
+    </section>
+    <section class="arrival paper" id="arrival" aria-labelledby="arrival-title">
+      <div class="wrap arrival-grid">
+        <div><p class="eyebrow highlight">Festival information</p><h2 id="arrival-title">Before<br> you arrive</h2></div>
+        <div class="arrival-list">
+          <details open><summary>When should I get there?</summary><p>Doors open 30 minutes before each screening. Arrive at least 15 minutes early with your confirmation ready. Late seating is at the venue team’s discretion.</p></details>
+          <details open><summary>Where do I check in?</summary><p>Go straight to your screening venue. Show your single ticket or your pass and screening reservation on your phone or on paper.</p></details>
+          <details open><summary>What access options are available?</summary><p>All three screens have wheelchair spaces. Check the <a href="#venues">venue guide</a> for entrances, lifts and hearing-loop information. Films with descriptive captions are marked in their screening details.</p></details>
+          <details open><summary>How do I get home after the late show?</summary><p>Night bus N4 leaves Station Square at 00:15 and 00:45 during the festival. The taxi rank is by Central Station’s east exit.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top"><p class="eyebrow"><span class="record"></span> 15–17 Oct 2027 · Bellwick</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+      <div class="footer-logo" aria-label="Late Cut">LATE<span>CUT</span><i aria-hidden="true"></i></div>
+      <div class="footer-bottom"><span>A fictional independent film festival.</span><nav aria-label="Footer"><a href="#programme">Programme</a><a href="#venues">Venues</a><a href="#passes">Passes</a></nav></div>
+    </div>
+  </footer>
+  <div id="travelling-frame" class="poster blue-hour" aria-hidden="true"><span class="poster-series">Late Cut presents</span><span class="poster-title">BLUE HOUR<br>MOTEL</span><span class="poster-credit">A film by Mara Vale</span></div>
+  <dialog id="screening" aria-labelledby="screening-title">
+    <div class="dialog-body">
+      <form method="dialog"><button type="submit" aria-label="Close screening details">×</button></form>
+      <div id="screening-content"></div>
+    </div>
+  </dialog>
+  <dialog id="planner" aria-labelledby="planner-title">
+    <div class="dialog-body">
+      <form method="dialog"><button type="submit" aria-label="Close my screenings">×</button></form>
+      <p class="eyebrow highlight">Late Cut · 15–17 Oct</p>
+      <h2 id="planner-title">My screenings</h2>
+      <p class="plan-disclaimer">Save your choices on this device and compare costs for one person. Late Cut is fictional and saved screenings are for planning.</p>
+      <p class="plan-status" role="status"></p>
+      <ul class="plan-list" id="plan-list"></ul>
+      <p id="plan-empty">Open a screening in the programme to add it to your plan.</p>
+      <dl class="plan-costs" hidden>
+        <div><dt>Single tickets</dt><dd id="single-total"></dd></div>
+        <div><dt>Festival pass</dt><dd id="pass-total"></dd></div>
+      </dl>
+      <p class="plan-saving" hidden></p>
+      <a class="button ink" href="#programme" data-plan-browse>Browse screenings <b aria-hidden="true">↗</b></a>
+    </div>
+  </dialog>
+</body>
+</html>
