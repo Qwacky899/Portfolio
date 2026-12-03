@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Dive from the waterline to the deep sea at Soundings, a fictional ocean discovery centre.">
+  <meta name="theme-color" content="#102a2f">
+  <title>Soundings — An ocean discovery centre</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="scale" aria-label="Depth scale">
+    <div class="scale-heading"><span>Depth</span> <span class="scale-unit">/ m</span></div>
+    <ol class="scale-stops">
+      <li><a class="stop" href="#surface" aria-current="location"><span class="stop-number">0 m</span><span class="stop-label">Surface</span></a></li>
+      <li><a class="stop" href="#kelp"><span class="stop-number">20 m</span><span class="stop-label">Kelp forest</span></a></li>
+      <li><a class="stop" href="#open"><span class="stop-number">120 m</span><span class="stop-label">Open water</span></a></li>
+      <li><a class="stop" href="#deep"><span class="stop-number">900 m</span><span class="stop-label">Deep sea</span></a></li>
+      <li class="stop-visit"><a class="stop" href="#visit"><span class="stop-number">↑</span><span class="stop-label">Visit</span></a></li>
+    </ol>
+    <button class="scale-story" type="button" data-story="" hidden><span class="small-plus" aria-hidden="true">+</span> Specimen story</button>
+  </nav>
+
+  <main id="main">
+    <section class="surface stage" id="surface" aria-labelledby="surface-title" data-depth="0">
+      <div class="plate surface-plate" aria-hidden="true"></div>
+      <header class="masthead shell">
+        <a class="signature" href="#surface" aria-label="Soundings home"><span class="wave" aria-hidden="true"><i></i><i></i><i></i></span> Soundings</a>
+        <a class="masthead-visit" href="#visit">Visit information <span aria-hidden="true">↗</span></a>
+      </header>
+      <div class="hero shell">
+        <p class="eyebrow surface-label"><span></span> At the waterline</p>
+        <h1 id="surface-title">SOUNDINGS</h1>
+        <p class="hero-subtitle">An ocean discovery centre</p>
+        <div class="hero-actions">
+          <a class="action primary" href="#kelp">Begin the descent <span aria-hidden="true">↓</span></a>
+          <a class="action secondary" href="#visit">Plan your visit <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="waterline-label shell" aria-hidden="true"><span>Sea level</span><b></b><span>00 m</span></div>
+      <a class="surface-next shell" href="#kelp" aria-label="Go to the kelp forest"><span aria-hidden="true">↓</span> Below the surface</a>
+    </section>
+
+    <section class="habitat kelp stage" id="kelp" aria-labelledby="kelp-title" data-depth="20">
+      <div class="plate habitat-plate" role="img" aria-label="Sunlight filters through a golden-green canopy of giant kelp"></div>
+      <div class="habitat-inner shell">
+        <header class="habitat-title">
+          <p class="eyebrow"><span>01</span> <i></i> 20 m below</p>
+          <h2 id="kelp-title">Kelp<br class="desktop-break"> forest</h2>
+          <p>A canopy turned towards the light.</p>
+        </header>
+        <button class="hotspot" type="button" data-story="kelp" aria-label="Open the giant kelp specimen story"><span aria-hidden="true">+</span></button>
+        <article class="specimen">
+          <p class="eyebrow">Specimen 01 <i></i> Brown alga</p>
+          <h3>Giant kelp</h3>
+          <p class="latin" lang="la">Macrocystis pyrifera</p>
+          <p>Look for the small, gas-filled floats where the blades meet the stalk. They lift the canopy towards the sun.</p>
+          <button class="story-link" type="button" data-story="kelp">Read the specimen story <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="habitat open stage" id="open" aria-labelledby="open-title" data-depth="120">
+      <div class="plate habitat-plate" role="img" aria-label="A translucent moon jelly with four pale rings drifts in blue water"></div>
+      <div class="habitat-inner shell">
+        <header class="habitat-title">
+          <p class="eyebrow"><span>02</span> <i></i> 120 m below</p>
+          <h2 id="open-title">Open<br class="desktop-break"> water</h2>
+          <p>Out of sight of the seabed.</p>
+        </header>
+        <button class="hotspot" type="button" data-story="open" aria-label="Open the moon jelly specimen story"><span aria-hidden="true">+</span></button>
+        <article class="specimen">
+          <p class="eyebrow">Specimen 02 <i></i> Jellyfish</p>
+          <h3>Moon jelly</h3>
+          <p class="latin" lang="la">Aurelia</p>
+          <p>Find the four pale rings inside the bell. The short fringe around its edge helps sweep food in as the jelly drifts.</p>
+          <button class="story-link" type="button" data-story="open">Read the specimen story <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="habitat deep stage" id="deep" aria-labelledby="deep-title" data-depth="900">
+      <div class="plate habitat-plate" role="img" aria-label="A black anglerfish faces left with a small glowing lure above its head"></div>
+      <div class="habitat-inner shell">
+        <header class="habitat-title">
+          <p class="eyebrow"><span>03</span> <i></i> 900 m below</p>
+          <h2 id="deep-title">Deep<br class="desktop-break"> sea</h2>
+          <p>Here, a little light goes a long way.</p>
+        </header>
+        <button class="hotspot" type="button" data-story="deep" aria-label="Open the black seadevil specimen story"><span aria-hidden="true">+</span></button>
+        <article class="specimen">
+          <p class="eyebrow">Specimen 03 <i></i> Anglerfish</p>
+          <h3>Black seadevil</h3>
+          <p class="latin" lang="la">Melanocetus johnsonii</p>
+          <p>Above the teeth, a tiny lure glows at the tip of a flexible stalk. The fish waits for curious prey to come within reach.</p>
+          <button class="story-link" type="button" data-story="deep">Read the specimen story <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <div class="ascent" aria-hidden="true">
+      <div class="plate"></div>
+      <p class="eyebrow">↑ <i></i> Back to daylight</p>
+    </div>
+
+    <section class="visit stage" id="visit" aria-labelledby="visit-title" data-depth="0">
+      <div class="visit-inner shell">
+        <header class="visit-header">
+          <div><p class="eyebrow"><span>↑</span> <i></i> At the surface</p><h2 id="visit-title">Plan your<br> visit<span>.</span></h2></div>
+          <div class="visit-intro"><p>Take the galleries at your own pace. Allow about 90 minutes for the full route.</p><p class="fiction-label">Fictional centre · Sample visitor information</p></div>
+        </header>
+
+        <div class="visit-grid">
+          <section class="visit-block tickets" aria-labelledby="tickets-title">
+            <h3 id="tickets-title">Tickets</h3>
+            <dl><div><dt>Adult</dt><dd>£16</dd></div><div><dt>Child, 5–15</dt><dd>£9</dd></div><div><dt>Under 5</dt><dd>Free</dd></div><div><dt>Essential companion</dt><dd>Free</dd></div></dl>
+            <a class="inline-link" href="#exhibit-map">See what’s inside <span aria-hidden="true">↘</span></a>
+          </section>
+          <section class="visit-block hours" aria-labelledby="hours-title">
+            <h3 id="hours-title">Opening hours</h3>
+            <dl><div><dt>Tuesday–Sunday</dt><dd>10.00–17.00</dd></div><div><dt>Monday</dt><dd>Closed</dd></div></dl>
+            <p>Last entry at 16.00.</p>
+          </section>
+          <section class="visit-block access" aria-labelledby="access-title">
+            <h3 id="access-title">Access</h3>
+            <p>The entrance, all galleries and toilets are step-free. Seating is available along the route.</p>
+            <details><summary>Light, sound and a quiet space</summary><p>The Deep Sea gallery has low light and a steady background soundtrack. A signed route leads directly from Open Water to the exit. The quiet room is beside the entrance.</p></details>
+          </section>
+        </div>
+
+        <section class="exhibit-map" id="exhibit-map" aria-labelledby="map-title">
+          <header><h3 id="map-title">Exhibit map</h3><p>Follow the main route or use the step-free bypass from Open Water.</p></header>
+          <ol class="map-route">
+            <li class="map-surface"><span>Start</span><strong>Entrance</strong><small>Tickets · Quiet room</small></li>
+            <li class="map-kelp"><a href="#kelp"><span>01</span><strong>Kelp Forest</strong><small>Giant kelp</small></a></li>
+            <li class="map-open"><a href="#open"><span>02</span><strong>Open Water</strong><small>Moon jelly</small></a></li>
+            <li class="map-deep"><a href="#deep"><span>03</span><strong>Deep Sea</strong><small>Black seadevil</small></a></li>
+            <li class="map-exit"><span>End</span><strong>Exit</strong><small>Accessible toilets</small></li>
+          </ol>
+          <p class="map-bypass"><span aria-hidden="true"></span> Open Water → Exit (step-free bypass)</p>
+        </section>
+        <footer class="footer"><a class="signature" href="#surface"><span class="wave" aria-hidden="true"><i></i><i></i><i></i></span> Soundings</a><span>A fictional ocean discovery centre</span><a class="inline-link" href="#surface">Back to the waterline <span aria-hidden="true">↑</span></a></footer>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="story" aria-labelledby="story-name">
+    <div class="story-inner">
+      <button class="story-close" type="button" aria-label="Close specimen story" autofocus>×</button>
+      <div class="story-content"></div>
+    </div>
+  </dialog>
+
+  <template id="story-kelp">
+    <p class="eyebrow">Specimen 01 <i></i> Kelp forest</p>
+    <h2 id="story-name">Giant kelp</h2>
+    <p class="latin" lang="la">Macrocystis pyrifera</p>
+    <p>Follow a strand down and you’ll find a holdfast clasping the rock. Higher up, small gas-filled floats buoy the blades into a sunlit canopy. Fish and invertebrates find food and shelter between the strands.</p>
+    <p class="story-source"><a href="https://www.montereybayaquarium.org/animals-the-ocean/ecosystems/kelp-forest">Kelp forests at Monterey Bay Aquarium ↗</a></p>
+  </template>
+  <template id="story-open">
+    <p class="eyebrow">Specimen 02 <i></i> Open water</p>
+    <h2 id="story-name">Moon jelly</h2>
+    <p class="latin" lang="la">Aurelia</p>
+    <p class="story-fact">The four pale rings are reproductive organs.</p>
+    <p>The jelly pulses its bell to swim, though currents still carry it along. Its short tentacles catch tiny animals and sweep them towards its mouth.</p>
+    <p class="story-source"><a href="https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/moon-jelly">Moon jelly at Monterey Bay Aquarium ↗</a></p>
+  </template>
+  <template id="story-deep">
+    <p class="eyebrow">Specimen 03 <i></i> Deep sea</p>
+    <h2 id="story-name">Black seadevil</h2>
+    <p class="latin" lang="la">Melanocetus johnsonii</p>
+    <p>That point of light belongs to a female anglerfish. A modified fin brings the lure in front of her mouth. She can stay almost still while the light draws small fish and crustaceans towards her.</p>
+    <p class="story-source"><a href="https://www.mbari.org/news/amazing-black-sea-devil-anglerfish-observed-in-monterey-bay/">A black seadevil encounter at MBARI ↗</a></p>
+  </template>
+</body>
+</html>

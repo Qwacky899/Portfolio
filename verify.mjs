@@ -7,7 +7,7 @@ const portfolioStyle = new URL('./take-two/styles.css', page);
 const css = readFileSync(portfolioStyle, 'utf8');
 const games = ['my-fidget-shop', 'boho-salon', 'the-lab', 'farm-soy', 'style-up', 'makeup-mayhem'];
 const systems = ['trading', 'inventory', 'hatching', 'breakables', 'vehicle-handling', 'construction'];
-const websites = ['tart-riot', 'late-cut', 'tin-tide'];
+const websites = ['tart-riot', 'late-cut', 'tin-tide', 'soundings'];
 const problems = [];
 
 function checkReferences(source, document) {

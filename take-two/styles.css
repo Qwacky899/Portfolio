@@ -199,11 +199,12 @@ img, video { display: block; width: 100%; }
 .render figcaption strong { display: block; color: var(--ink); font-size: 17px; }
 
 .website-section { padding-block: clamp(53px, 7vw, 104px); background: #171423; border-top: 1px solid var(--line); }
-.website-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.website-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .website { display: flex; flex-direction: column; gap: 9px; min-width: 0; padding: 15px; border-top: 3px solid var(--site-color); background: #211c30; }
 #tart-riot { --site-color: #c4f76e; }
 #late-cut { --site-color: #ff9b6b; }
 #tin-tide { --site-color: #9cbbff; }
+#soundings { --site-color: #8adecf; }
 .website img { height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #0b0a11; }
 .website h3 { font-size: clamp(36px, 4vw, 59px); }
 .website-actions { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: auto; }
