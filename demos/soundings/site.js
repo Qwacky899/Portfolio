@@ -4,21 +4,43 @@ const scaleStory = document.querySelector('.scale-story');
 const story = document.querySelector('.story');
 const storyContent = document.querySelector('.story-content');
 const storyClose = document.querySelector('.story-close');
-const plates = [...document.querySelectorAll('.plate')];
+const scenes = [...document.querySelectorAll('.plate')].map(plate => ({ plate, section: plate.parentElement }));
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const compact = matchMedia('(max-width: 850px)');
 const film = new URLSearchParams(location.search).get('film');
 
 let activeStage;
 let openStory;
 let returnFocus;
-let layout = [];
 let scrollQueued = false;
 
 if (film !== null) document.documentElement.dataset.film = film;
 
-function measure() {
-  layout = plates.map(plate => ({ plate, section: plate.parentElement }));
-  updateView();
+function updateMotion() {
+  if (reducedMotion.matches) return;
+  const viewport = innerHeight;
+  for (const { plate, section } of scenes) {
+    const { top, bottom, height } = section.getBoundingClientRect();
+    if (bottom < 0 || top > viewport) continue;
+
+    const distance = (viewport - height) / 2 - top;
+    if (film !== null) {
+      plate.style.setProperty('--drift', `${Math.max(-26, Math.min(26, distance * .083)).toFixed(2)}px`);
+      continue;
+    }
+
+    const progress = Math.max(0, Math.min(1, (viewport - top) / (viewport + height)));
+    const push = progress * progress * (3 - 2 * progress);
+    const light = .49 + .44 * Math.sin(progress * Math.PI);
+    const travel = Math.max(-1, Math.min(1, distance / viewport));
+    const drift = travel * (compact.matches ? 54 : 110);
+
+    section.style.setProperty('--camera-push', push.toFixed(3));
+    section.style.setProperty('--drift', `${drift.toFixed(2)}px`);
+    section.style.setProperty('--pan', `${(drift * .17).toFixed(2)}px`);
+    section.style.setProperty('--light-drift', `${(drift * 1.7).toFixed(2)}px`);
+    section.style.setProperty('--light-opacity', light.toFixed(3));
+  }
 }
 
 function updateView() {
@@ -39,14 +61,7 @@ function updateView() {
     if (scene) scaleStory.setAttribute('aria-label', scene.getAttribute('aria-label'));
   }
 
-  if (!reducedMotion.matches) {
-    for (const { plate, section } of layout) {
-      const { top, bottom, height } = section.getBoundingClientRect();
-      if (bottom < 0 || top > innerHeight) continue;
-      const distance = (innerHeight / 2 - top - height / 2) * .083;
-      plate.style.setProperty('--drift', `${Math.max(-26, Math.min(26, distance)).toFixed(2)}px`);
-    }
-  }
+  updateMotion();
 }
 
 function queueScroll() {
@@ -63,6 +78,7 @@ function showStory(id, trigger) {
   if (!template || (story.open && id === openStory)) return;
   returnFocus = trigger;
   openStory = id;
+  story.dataset.habitat = id;
   storyContent.replaceChildren(template.content.cloneNode(true));
   if (!story.open) story.showModal();
   storyClose.focus({ preventScroll: true });
@@ -84,7 +100,7 @@ addEventListener('scroll', queueScroll, { passive: true });
 addEventListener('resize', queueScroll);
 addEventListener('pageshow', updateView);
 reducedMotion.addEventListener('change', updateView);
-measure();
+updateView();
 
 if (film !== null) {
   window.soundingsFrame = (y, storyId, cue = false, push = 0, reveal = 1) => {
